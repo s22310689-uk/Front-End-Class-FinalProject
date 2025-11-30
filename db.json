@@ -1,0 +1,28 @@
+{
+  "Accounts": [
+    {
+      "id": "0",
+      "first_name": "Joshua",
+      "last_name": "Tulangi",
+      "email": "abcdef@gmail.com",
+      "password": "abcdef"
+    }
+  ],
+
+  "Menus": [
+    {
+      "id": "0",
+      "name": "Margherita Pizza",
+      "description": "Classic delight with 100% real mozzarella cheese",
+      "price": 8.99,
+      "image": "margherita.jpg"
+    },
+    {
+      "id": "1",
+      "name": "Pepperoni Pizza",
+      "description": "A classic favorite topped with pepperoni and cheese",
+      "price": 10.99,
+      "image": "pepperoni.jpg"
+    }
+  ]
+}

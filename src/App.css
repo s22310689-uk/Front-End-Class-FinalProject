@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.placeholder-bold-red::placeholder {
+  color: #ef4444; /* Tailwind red-500 */
+  font-weight: bold;
+}
